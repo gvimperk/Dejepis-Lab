@@ -1,0 +1,15 @@
+# Závislosti a výstupy buildu
+node_modules
+dist
+dist-ssr
+.vite
+
+# Lokální prostředí a logy
+.env
+.env.*
+*.local
+npm-debug.log*
+
+# Systémové soubory
+.DS_Store
+Thumbs.db

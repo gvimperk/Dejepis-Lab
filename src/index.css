@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/*
+ * Teplá historická paleta učebnice DějepisLab.
+ * Hlavní akcent: sytě jantarová/zlatohnědá (#b45309)
+ * Doplňková barva: tmavě břidlicová (#1e293b)
+ * Hodnoty se synchronizují také z src/config/subject.ts (applySubjectTheme).
+ */
+:root {
+  --textbook-primary: #b45309;
+  --textbook-primary-hover: #92400e;
+  --textbook-primary-soft: #fef3c7;
+  --textbook-primary-soft-text: #78350f;
+  --textbook-primary-border: #d97706;
+  --textbook-accent: #1e293b;
+  --textbook-surface: #faf8f5;
+}
+
+@theme inline {
+  --color-brand: var(--textbook-primary);
+  --color-brand-hover: var(--textbook-primary-hover);
+  --color-brand-soft: var(--textbook-primary-soft);
+  --color-brand-soft-text: var(--textbook-primary-soft-text);
+  --color-brand-border: var(--textbook-primary-border);
+  --color-brand-accent: var(--textbook-accent);
+  --color-surface: var(--textbook-surface);
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: var(--textbook-surface);
+    color: #0f172a;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
